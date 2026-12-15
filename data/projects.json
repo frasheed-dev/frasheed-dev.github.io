@@ -1,0 +1,61 @@
+{
+  "projects": [
+    {
+      "id": "specrag",
+      "title": "SpecRAG",
+      "tag": "Retrieval · Open Source",
+      "summary": "Structure-aware hybrid RAG for technical specs: tables, hex IDs, register names and statutory symbols that naive vector search destroys. Qdrant + custom BM25 + RRF + cross-encoder reranking, with zero-cost 5-provider LLM failover.",
+      "metrics": [
+        { "value": "94.0%", "label": "Recall@5" },
+        { "value": "0.893", "label": "MRR" },
+        { "value": "4", "label": "HF benchmarks" }
+      ],
+      "bars": { "label": "TechQA Recall@5 (734 chunks)", "from": 22, "to": 94, "fromLabel": "Naive 22%", "toLabel": "SpecRAG 94%" },
+      "stack": ["Python", "Qdrant", "BM25", "RRF", "Reranker", "Streamlit"],
+      "links": [{ "label": "GitHub", "url": "https://github.com/frasheed-dev/specrag" }]
+    },
+    {
+      "id": "genai-pro",
+      "title": "GenAI-Pro-Agent",
+      "tag": "Production Ops · Open Source",
+      "summary": "A hardened, autonomous AI news and publishing pipeline running 24/7 at €0/month. It has multi-provider LLM failover, a 3-layer prompt-injection defense, CI-gated evals, a runtime self-critique loop and OpenTelemetry tracing. It publishes to the live hub genai-pro.com.",
+      "metrics": [
+        { "value": "83", "label": "unit tests" },
+        { "value": "26", "label": "eval cases" },
+        { "value": "0", "label": "secret leaks" }
+      ],
+      "stack": ["Python", "uv", "OpenTelemetry", "GitHub Actions", "Docker", "Vercel"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/frasheed-dev/GenAI-Pro-Agent" },
+        { "label": "genai-pro.com", "url": "https://www.genai-pro.com/" }
+      ]
+    },
+    {
+      "id": "super-ai-pm",
+      "title": "super-ai-pm",
+      "tag": "Agent Skills · Open Source",
+      "summary": "An evaluated Agent Skills toolkit for technical B2B product engineering. It has 10 core and 5 optional skills for IDE agents and chat apps, shipped with planted-trap evals and honest limitation reporting.",
+      "metrics": [
+        { "value": "15", "label": "skills" },
+        { "value": "15/21", "label": "capability wins" },
+        { "value": "7→1", "label": "commitment violations" }
+      ],
+      "stack": ["Python", "Agent Skills", "Evals", "Cross-OS CI"],
+      "links": [{ "label": "GitHub", "url": "https://github.com/frasheed-dev/super-ai-pm" }]
+    },
+    {
+      "id": "fusa-agents",
+      "title": "Agentic AI for Functional Safety",
+      "tag": "Enterprise · Award-winning",
+      "summary": "Multi-agent systems with human-in-the-loop gates and deterministic verification that turn semiconductor design specs into ISO 26262 safety analyses. Led the team to an Honorable Mention in Cadence's 2026 Agentic AI Buildathon. Public summary only.",
+      "metrics": [
+        { "value": "$10k", "label": "Buildathon award" },
+        { "value": "9", "label": "agent stages" },
+        { "value": "2", "label": "publications" }
+      ],
+      "stack": ["LangGraph", "RAG", "Tool calling", "HITL", "ISO 26262"],
+      "links": []
+    }
+  ],
+  "next": "Flagship spec-analysis agent: FastMCP tools → LangGraph + HITL → OpenTelemetry evals → GCP Cloud Run / ADK"
+}
