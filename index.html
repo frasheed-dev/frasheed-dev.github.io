@@ -37,7 +37,6 @@
   <main id="top">
     <section class="hero wrap">
       <div class="hero-text reveal">
-        <img class="avatar" src="assets/farhan.jpg" alt="Portrait of Farhan Rasheed" width="132" height="132" />
         <p class="eyebrow">Munich, Germany</p>
         <h1>Dr.-Ing. Farhan Rasheed</h1>
         <p class="role">Agentic AI × Product Engineering</p>
@@ -48,27 +47,8 @@
         </div>
       </div>
 
-      <div class="hero-art reveal" aria-hidden="true">
-        <svg viewBox="0 0 470 340" class="flow" role="img" aria-label="Animated multi-agent system taking an idea through agents, a critic and a human gate to release">
-<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
-<path class="rail" d="M70 125 H105 V305" />
-<line class="rail" x1="205" y1="305" x2="225" y2="305" marker-end="url(#ah)"/>
-<line class="rail" x1="335" y1="305" x2="355" y2="305" marker-end="url(#ah)"/>
-<path class="loop" d="M95 305 H30 V215 H93" marker-end="url(#ah)"/>
-<text x="38" y="262" class="art" style="text-anchor:start">revise</text>
-<g class="st io"><rect x="10" y="100" width="60" height="50" rx="12"/><text x="40" y="129" class="nm mid">Idea</text></g>
-<rect class="box" x="95" y="20" width="210" height="235" rx="14"/>
-<text x="115" y="40" class="lbl">ORCHESTRATOR · AGENT TEAM</text>
-<g class="st" style="--d:1.8s"><rect x="115" y="52" width="170" height="30" rx="8"/><text x="127" y="71" class="nm">Discover</text><text x="274" y="71" class="art">brief</text></g>
-<g class="st" style="--d:2.7s"><rect x="115" y="92" width="170" height="30" rx="8"/><text x="127" y="111" class="nm">Define</text><text x="274" y="111" class="art">spec</text></g>
-<g class="st" style="--d:3.5s"><rect x="115" y="132" width="170" height="30" rx="8"/><text x="127" y="151" class="nm">Design</text><text x="274" y="151" class="art">architecture</text></g>
-<g class="st" style="--d:4.4s"><rect x="115" y="172" width="170" height="30" rx="8"/><text x="127" y="191" class="nm">Prototype</text><text x="274" y="191" class="art">demo</text></g>
-<g class="st" style="--d:5.3s"><rect x="115" y="212" width="170" height="30" rx="8"/><text x="127" y="231" class="nm">Plan & docs</text><text x="274" y="231" class="art">backlog</text></g>
-<g class="st" style="--d:6.9s"><rect x="95" y="285" width="110" height="40" rx="10" class="crit"/><text x="150" y="309" class="nm mid">Critic · evals</text></g>
-<g class="st" style="--d:10.8s"><rect x="225" y="285" width="110" height="40" rx="20"/><text x="280" y="309" class="nm mid">Human gate</text></g>
-<g class="st io" style="--d:12.9s"><rect x="355" y="285" width="100" height="40" rx="10"/><text x="405" y="309" class="nm mid">Release</text></g>
-<circle r="6" class="packet"><animateMotion dur="14s" repeatCount="indefinite" path="M70 125 H105 V67 V245 V305 H405"/></circle>
-</svg>
+      <div class="hero-art reveal">
+        <div class="photo"><img src="assets/farhan.jpg" alt="Portrait of Farhan Rasheed" width="300" height="300" /></div>
       </div>
     </section>
 
@@ -87,6 +67,77 @@
           <h3>Eval-first rigor</h3>
           <p>I benchmark every system and publish the numbers, including the limitations. CI-gated evals, tracing and security hygiene are part of the build.</p>
         </article>
+      </div>
+    </section>
+
+    <section id="system" class="wrap">
+      <h2 class="reveal">How I build agentic products</h2>
+      <div class="sys reveal">
+        <svg viewBox="0 0 900 440" class="sys-svg" role="img" aria-label="Animated multi-agent system: an orchestrator coordinates discover, define, design, build and critic agents from idea to release">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+<path class="arrow" d="M450 42 V 106" marker-end="url(#ah)"/>
+<path class="arrow" d="M410 150 C 340 150 290 95 194 95" marker-end="url(#ah)"/>
+<path class="arrow" d="M410 190 C 340 190 290 300 194 300" marker-end="url(#ah)"/>
+<path class="arrow" d="M490 150 C 560 150 610 95 706 95" marker-end="url(#ah)"/>
+<path class="arrow" d="M450 274 V 308" marker-end="url(#ah)"/>
+<path class="arrow" d="M490 190 C 560 190 610 300 706 300" marker-end="url(#ah)"/>
+<path class="arrow" d="M738 324 C 712 346 696 354 672 354" marker-end="url(#ah)"/>
+<g transform="translate(450 22)"><rect x="-38" y="-16" width="76" height="30" rx="15" class="chip io"/><text y="4" class="nm mid">Idea</text></g>
+<g transform="translate(600 355)"><rect x="-56" y="-16" width="112" height="30" rx="15" class="chip io"/><text y="4" class="nm mid">Release</text></g>
+<g transform="translate(450 170)"><g transform="scale(1.4)"><g class="ag hub" style="--d:0s"><line x1="0" y1="-41" x2="0" y2="-28" stroke="#14233a" stroke-width="2.5"/><circle cx="0" cy="-43" r="4" fill="#4aa3ff" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-31" y="-14" width="6" height="14" rx="3" fill="#4aa3ff" stroke="#14233a" stroke-width="2.5"/><rect x="25" y="-14" width="6" height="14" rx="3" fill="#4aa3ff" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-26" y="-28" width="52" height="42" rx="13" fill="#4aa3ff" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-18" y="-20" width="36" height="24" rx="9" fill="#14233a"/>
+<circle class="eye" cx="-7" cy="-8" r="3.4"/><circle class="eye" cx="7" cy="-8" r="3.4"/>
+<rect x="-22" y="17" width="44" height="26" rx="10" fill="#79bcff" stroke="#14233a" stroke-width="2.5"/></g></g>
+<text y="96" class="nm">Orchestrator</text><text y="112" class="art">+ human gate</text></g>
+<g transform="translate(130 95)"><g class="ag" style="--d:2s"><circle class="ring" r="58"/><line x1="0" y1="-41" x2="0" y2="-28" stroke="#14233a" stroke-width="2.5"/><circle cx="0" cy="-43" r="4" fill="#f26b6b" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-31" y="-14" width="6" height="14" rx="3" fill="#f26b6b" stroke="#14233a" stroke-width="2.5"/><rect x="25" y="-14" width="6" height="14" rx="3" fill="#f26b6b" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-26" y="-28" width="52" height="42" rx="13" fill="#f26b6b" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-18" y="-20" width="36" height="24" rx="9" fill="#14233a"/>
+<circle class="eye" cx="-7" cy="-8" r="3.4"/><circle class="eye" cx="7" cy="-8" r="3.4"/>
+<rect x="-22" y="17" width="44" height="26" rx="10" fill="#f58c8c" stroke="#14233a" stroke-width="2.5"/></g>
+<g transform="translate(-66 20)"><rect x="-17" y="-14" width="34" height="28" rx="5" class="ic"/><path class="il" d="M-10 -6H10M-10 0H10M-10 6H3"/></g>
+<text y="66" class="nm">Discover agent</text><text y="81" class="art">→ brief</text></g>
+<g transform="translate(130 300)"><g class="ag" style="--d:4s"><circle class="ring" r="58"/><line x1="0" y1="-41" x2="0" y2="-28" stroke="#14233a" stroke-width="2.5"/><circle cx="0" cy="-43" r="4" fill="#3b5b8f" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-31" y="-14" width="6" height="14" rx="3" fill="#3b5b8f" stroke="#14233a" stroke-width="2.5"/><rect x="25" y="-14" width="6" height="14" rx="3" fill="#3b5b8f" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-26" y="-28" width="52" height="42" rx="13" fill="#3b5b8f" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-18" y="-20" width="36" height="24" rx="9" fill="#14233a"/>
+<circle class="eye" cx="-7" cy="-8" r="3.4"/><circle class="eye" cx="7" cy="-8" r="3.4"/>
+<rect x="-22" y="17" width="44" height="26" rx="10" fill="#4d72ad" stroke="#14233a" stroke-width="2.5"/></g>
+<g transform="translate(-66 20)"><rect x="-17" y="-14" width="34" height="28" rx="5" class="ic"/><path class="il" d="M-11 -6h3M-5 -6H10M-11 0h3M-5 0H10M-11 6h3M-5 6H10"/></g>
+<text y="66" class="nm">Define agent</text><text y="81" class="art">→ spec</text></g>
+<g transform="translate(770 95)"><g class="ag" style="--d:6s"><circle class="ring" r="58"/><line x1="0" y1="-41" x2="0" y2="-28" stroke="#14233a" stroke-width="2.5"/><circle cx="0" cy="-43" r="4" fill="#3cc4a8" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-31" y="-14" width="6" height="14" rx="3" fill="#3cc4a8" stroke="#14233a" stroke-width="2.5"/><rect x="25" y="-14" width="6" height="14" rx="3" fill="#3cc4a8" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-26" y="-28" width="52" height="42" rx="13" fill="#3cc4a8" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-18" y="-20" width="36" height="24" rx="9" fill="#14233a"/>
+<circle class="eye" cx="-7" cy="-8" r="3.4"/><circle class="eye" cx="7" cy="-8" r="3.4"/>
+<rect x="-22" y="17" width="44" height="26" rx="10" fill="#5fd6bd" stroke="#14233a" stroke-width="2.5"/></g>
+<g transform="translate(66 20)"><rect x="-17" y="-14" width="34" height="28" rx="5" class="ic"/><rect class="il" x="-11" y="-8" width="9" height="7"/><rect class="il" x="2" y="1" width="9" height="7"/><path class="il" d="M-2 -4H6V1"/></g>
+<text y="66" class="nm">Design agent</text><text y="81" class="art">→ architecture</text></g>
+<g transform="translate(450 355)"><g class="ag" style="--d:8s"><circle class="ring" r="58"/><line x1="0" y1="-41" x2="0" y2="-28" stroke="#14233a" stroke-width="2.5"/><circle cx="0" cy="-43" r="4" fill="#f2a33c" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-31" y="-14" width="6" height="14" rx="3" fill="#f2a33c" stroke="#14233a" stroke-width="2.5"/><rect x="25" y="-14" width="6" height="14" rx="3" fill="#f2a33c" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-26" y="-28" width="52" height="42" rx="13" fill="#f2a33c" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-18" y="-20" width="36" height="24" rx="9" fill="#14233a"/>
+<circle class="eye" cx="-7" cy="-8" r="3.4"/><circle class="eye" cx="7" cy="-8" r="3.4"/>
+<rect x="-22" y="17" width="44" height="26" rx="10" fill="#f6bb68" stroke="#14233a" stroke-width="2.5"/></g>
+<g transform="translate(-66 20)"><rect x="-17" y="-14" width="34" height="28" rx="5" class="ic"/><path class="il" d="M-17 -6H17M-12 -10h.1M-8 -10h.1"/><path class="il" d="M-9 8L-3 1L2 6L6 2L10 8"/></g>
+<text y="66" class="nm">Build agent</text><text y="81" class="art">→ prototype</text></g>
+<g transform="translate(770 300)"><g class="ag" style="--d:10s"><circle class="ring" r="58"/><line x1="0" y1="-41" x2="0" y2="-28" stroke="#14233a" stroke-width="2.5"/><circle cx="0" cy="-43" r="4" fill="#9b7bf2" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-31" y="-14" width="6" height="14" rx="3" fill="#9b7bf2" stroke="#14233a" stroke-width="2.5"/><rect x="25" y="-14" width="6" height="14" rx="3" fill="#9b7bf2" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-26" y="-28" width="52" height="42" rx="13" fill="#9b7bf2" stroke="#14233a" stroke-width="2.5"/>
+<rect x="-18" y="-20" width="36" height="24" rx="9" fill="#14233a"/>
+<circle class="eye" cx="-7" cy="-8" r="3.4"/><circle class="eye" cx="7" cy="-8" r="3.4"/>
+<rect x="-22" y="17" width="44" height="26" rx="10" fill="#b39cf6" stroke="#14233a" stroke-width="2.5"/></g>
+<g transform="translate(66 20)"><rect x="-17" y="-14" width="34" height="28" rx="5" class="ic"/><path class="il" d="M-9 0L-3 6L9 -8"/></g>
+<text y="66" class="nm">Critic agent</text><text y="81" class="art">→ evals</text></g>
+<circle r="6" class="packet" opacity="0"><animateMotion dur="12s" begin="0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.16;1" path="M450 42 V 106"/><animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.15;0.17;1"/></circle>
+<circle r="6" class="packet" opacity="0"><animateMotion dur="12s" begin="2s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.16;1" path="M410 150 C 340 150 290 95 194 95"/><animate attributeName="opacity" dur="12s" begin="2s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.15;0.17;1"/></circle>
+<circle r="6" class="packet" opacity="0"><animateMotion dur="12s" begin="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.16;1" path="M410 190 C 340 190 290 300 194 300"/><animate attributeName="opacity" dur="12s" begin="4s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.15;0.17;1"/></circle>
+<circle r="6" class="packet" opacity="0"><animateMotion dur="12s" begin="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.16;1" path="M490 150 C 560 150 610 95 706 95"/><animate attributeName="opacity" dur="12s" begin="6s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.15;0.17;1"/></circle>
+<circle r="6" class="packet" opacity="0"><animateMotion dur="12s" begin="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.16;1" path="M450 274 V 308"/><animate attributeName="opacity" dur="12s" begin="8s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.15;0.17;1"/></circle>
+<circle r="6" class="packet" opacity="0"><animateMotion dur="12s" begin="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.16;1" path="M490 190 C 560 190 610 300 706 300"/><animate attributeName="opacity" dur="12s" begin="10s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.01;0.15;0.17;1"/></circle>
+</svg>
       </div>
     </section>
 
