@@ -42,6 +42,47 @@
       ]
     },
     {
+      "id": "agentic-rag-mcp",
+      "title": "Agentic RAG + MCP",
+      "tag": "Agentic RAG · MCP · Open Source",
+      "summary": "Corrective RAG agent powered by Python (FastMCP) and TypeScript MCP servers. Combines SpecRAG retrieval with deterministic read-only DuckDB SQL, AST math/unit conversion, and Pydantic compliance checks, plus calibrated abstention on out-of-domain queries.",
+      "metrics": [
+        {
+          "value": "93.3%",
+          "label": "Trap abstention"
+        },
+        {
+          "value": "100%",
+          "label": "FinQA Recall@5"
+        },
+        {
+          "value": "3",
+          "label": "HF benchmarks"
+        }
+      ],
+      "bars": {
+        "label": "End-to-end tool & compliance accuracy",
+        "from": 35,
+        "to": 100,
+        "fromLabel": "Static SpecRAG 35%",
+        "toLabel": "Agentic RAG + MCP 100%"
+      },
+      "stack": [
+        "Python",
+        "FastMCP",
+        "TypeScript MCP",
+        "DuckDB",
+        "Corrective RAG",
+        "Pydantic"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/frasheed-dev/agentic-rag-mcp"
+        }
+      ]
+    },
+    {
       "id": "genai-pro",
       "title": "GenAI-Pro-Agent",
       "tag": "Production Ops · Open Source",
@@ -112,5 +153,5 @@
       ]
     }
   ],
-  "next": "Flagship spec-analysis agent: FastMCP tools → LangGraph + HITL → OpenTelemetry evals → GCP Cloud Run / ADK"
+  "next": "Flagship spec-analysis agent: LangGraph + HITL → OpenTelemetry evals → GCP Cloud Run / ADK"
 }
